@@ -1,4 +1,4 @@
-# KPI Tracking Dashboard | Tableau
+# Executive Business Intelligence Dashboard | Tableau | SQL
 
 ## Project Overview
 
