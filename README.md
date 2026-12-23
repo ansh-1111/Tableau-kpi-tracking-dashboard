@@ -1,6 +1,6 @@
-# Executive KPI dashboard
+# Executive KPI Dashboard | Tableau & SQL
 
-**Tableau Desktop · SQL · Excel** 
+**Tableau Desktop · SQL · Excel**
 
 Where should a manager investigate when sales rise but profit falls? This sample dashboard connects annual KPIs to weekly trends, regional sales, product rankings and fulfilment.
 
